@@ -1,0 +1,29 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Runtime.Remoting.Contexts;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace CSLightReal
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            int money;
+            int crystal;
+            int crystalUnitPrice = 5;
+
+            Console.WriteLine("Добро пожаловать в магазин кристалов");
+            Console.WriteLine($"Сегодня наши кристалы стоят {crystalUnitPrice} монет");
+            Console.Write("Сколько у Вас есть монет?: ");
+            money = Convert.ToInt32(Console.ReadLine());
+            Console.Write("Скотлько кристалов вы хотите купить? ");
+            crystal = Convert.ToInt32( Console.ReadLine());
+
+
+            money -= crystal * crystalUnitPrice;
+
+
+            Console.WriteLine($"Теперь у вас есть {crystal} кристалов и осталось {money} монет");
